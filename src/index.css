@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-border: hsl(30 12% 89%);
+  --color-input: hsl(30 12% 89%);
+  --color-ring: hsl(160 22% 33%);
+  --color-background: hsl(40 20% 98%);
+  --color-foreground: hsl(30 8% 12%);
+  --color-primary: hsl(160 22% 27%);
+  --color-primary-foreground: hsl(40 30% 98%);
+  --color-secondary: hsl(36 18% 94%);
+  --color-secondary-foreground: hsl(30 8% 12%);
+  --color-destructive: hsl(6 62% 48%);
+  --color-destructive-foreground: hsl(40 30% 98%);
+  --color-muted: hsl(36 18% 94%);
+  --color-muted-foreground: hsl(30 6% 44%);
+  --color-accent: hsl(36 22% 92%);
+  --color-accent-foreground: hsl(30 8% 12%);
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(30 8% 12%);
+  --radius: 0.25rem;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.011em;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
