@@ -2,7 +2,6 @@ import type { EmailFormData, OTPFormData } from "@/components/auth/schemas";
 
 export interface EmailStepProps {
   onEmailSubmit: (data: EmailFormData) => void;
-  onGitHubAuth: () => void;
   isLoading: boolean;
 }
 

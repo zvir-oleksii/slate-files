@@ -16,7 +16,6 @@ export function Auth() {
     userEmail,
     handleEmailSubmit,
     handleOTPSubmit,
-    handleGitHubAuth,
     handleBackToEmail,
   } = useAuth();
 
@@ -37,7 +36,6 @@ export function Auth() {
           {step === "email" ? (
             <EmailStep
               onEmailSubmit={handleEmailSubmit}
-              onGitHubAuth={handleGitHubAuth}
               isLoading={isLoading}
             />
           ) : (
